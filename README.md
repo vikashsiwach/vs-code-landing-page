@@ -3,11 +3,9 @@
 A responsive landing page inspired by the Visual Studio Code website. The project is built with plain HTML and CSS only.
 
 ## Demo Video
-[
 
 https://github.com/user-attachments/assets/90466f68-04ab-4a97-a78a-afda08e17d08
 
-](url)
 
 ## Files
 
